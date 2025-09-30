@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "HotelWebApi.Controllers.GuestController",
+    "Method": "CreateGuest",
+    "RelativePath": "api/Guest/CreateGuest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "HotelWebApi.Models.Guest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HotelWebApi.Controllers.GuestController",
+    "Method": "DeleteGuest",
+    "RelativePath": "api/Guest/DeleteGuest",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HotelWebApi.Controllers.GuestController",
+    "Method": "EditGuest",
+    "RelativePath": "api/Guest/EditGuest",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "obj",
+        "Type": "HotelWebApi.Models.Guest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HotelWebApi.Controllers.GuestController",
+    "Method": "GetGuestById",
+    "RelativePath": "api/Guest/GetGuestById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HotelWebApi.Controllers.GuestController",
+    "Method": "GetGuestList",
+    "RelativePath": "api/Guest/GetGuestList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
